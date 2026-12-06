@@ -1,0 +1,40 @@
+<view class="page">
+  <!-- The button between the tags goes into empty-state's <slot> -->
+  <empty-state
+    wx:if="{{items.length === 0}}"
+    icon="🛒"
+    title="Your cart is empty"
+    description="Products you add on Home or a product page show up here."
+  >
+    <button class="btn btn-primary" hover-class="btn-hover" bindtap="goShopping">Go shopping</button>
+  </empty-state>
+
+  <!-- <block> groups nodes without adding an element to the page -->
+  <block wx:else>
+    <view wx:for="{{items}}" wx:key="id" class="card item">
+      <image class="thumb" src="{{item.thumbnail}}" mode="aspectFill" data-id="{{item.id}}" bindtap="openProduct" />
+      <view class="info">
+        <view class="title" data-id="{{item.id}}" bindtap="openProduct">{{item.title}}</view>
+        <view class="price">{{item.priceText}}</view>
+        <view class="row">
+          <quantity-stepper value="{{item.quantity}}" data-id="{{item.id}}" bind:change="onQuantityChange" />
+          <text class="remove" data-id="{{item.id}}" bindtap="onRemove">Remove</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="checkout-bar">
+      <view>
+        <view class="muted">Total ({{count}} items)</view>
+        <view class="total">{{totalText}}</view>
+      </view>
+      <button
+        class="btn btn-primary"
+        hover-class="btn-hover"
+        loading="{{submitting}}"
+        disabled="{{submitting}}"
+        bindtap="onCheckout"
+      >{{loggedIn ? 'Checkout' : 'Log in to check out'}}</button>
+    </view>
+  </block>
+</view>

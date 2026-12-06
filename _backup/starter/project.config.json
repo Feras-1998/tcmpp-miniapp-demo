@@ -1,0 +1,23 @@
+{
+	"description": "Empty Tencent Cloud Mini Program (TCMPP / TCSAS) starter project",
+	"projectname": "tcmpp-miniapp-test-1",
+	"appid": "",
+	"compileType": "miniprogram",
+	"setting": {
+		"es6": true,
+		"enhance": true,
+		"postcss": true,
+		"minified": true,
+		"urlCheck": false,
+		"newFeature": true,
+		"nodeModules": true,
+		"autoAudits": false,
+		"uploadWithSourceMap": true,
+		"uglifyFileName": true,
+		"remoteDebugLogEnable": true,
+		"prefetch": false
+	},
+	"SASappid": "touristId",
+	"scripts": {},
+	"condition": {}
+}

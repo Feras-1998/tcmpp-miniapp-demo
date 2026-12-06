@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "Profile",
+  "usingComponents": {
+    "empty-state": "/components/empty-state/empty-state"
+  }
+}

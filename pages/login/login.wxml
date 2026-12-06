@@ -1,0 +1,36 @@
+<view class="page">
+  <view class="card">
+    <view class="heading">Welcome back</view>
+    <view class="muted">The DummyJSON demo account is filled in for you: emilys / emilyspass</view>
+
+    <view class="field">
+      <view class="label">Username</view>
+      <input class="input" value="{{username}}" placeholder="Username" bindinput="onUsernameInput" />
+    </view>
+
+    <view class="field">
+      <view class="label">Password</view>
+      <view class="input-row">
+        <input
+          class="input"
+          value="{{password}}"
+          password="{{!showPassword}}"
+          placeholder="Password"
+          bindinput="onPasswordInput"
+          bindconfirm="onSubmit"
+        />
+        <text class="toggle" bindtap="togglePassword">{{showPassword ? 'Hide' : 'Show'}}</text>
+      </view>
+    </view>
+
+    <view wx:if="{{error}}" class="error">{{error}}</view>
+
+    <button
+      class="btn btn-primary btn-block"
+      hover-class="btn-hover"
+      loading="{{submitting}}"
+      disabled="{{submitting}}"
+      bindtap="onSubmit"
+    >Log in</button>
+  </view>
+</view>

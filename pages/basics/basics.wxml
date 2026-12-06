@@ -1,0 +1,69 @@
+<view class="page">
+  <!-- 1. Lifecycle and the page stack -->
+  <view class="card">
+    <view class="section-title">Lifecycle and page stack</view>
+    <view class="muted">This page is <text class="strong">{{name}}</text>. Stack ({{stackDepth}}): {{stackText}}</view>
+    <view class="btn-row">
+      <button class="btn btn-primary btn-small" hover-class="btn-hover" bindtap="openAnother">navigateTo</button>
+      <button class="btn btn-ghost btn-small" hover-class="btn-hover" bindtap="replaceThis">redirectTo</button>
+      <button class="btn btn-ghost btn-small" hover-class="btn-hover" bindtap="goBack">navigateBack</button>
+      <button class="btn btn-ghost btn-small" hover-class="btn-hover" bindtap="goBackToFirst">Back to first page</button>
+    </view>
+    <view class="log">
+      <view wx:for="{{log}}" wx:key="id" class="log-line">
+        <text class="log-time">{{item.time}}</text>
+        <text class="log-source">{{item.source}}</text>
+        <text>{{item.hook}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 2. Data binding: {{count}} re-renders after every setData -->
+  <view class="card">
+    <view class="section-title">Data binding and setData</view>
+    <view class="counter">{{count}}</view>
+    <view class="btn-row center">
+      <button class="btn btn-ghost btn-small" hover-class="btn-hover" bindtap="decrement">−1</button>
+      <button class="btn btn-ghost btn-small" hover-class="btn-hover" bindtap="reset">Reset</button>
+      <button class="btn btn-primary btn-small" hover-class="btn-hover" bindtap="increment">+1</button>
+    </view>
+    <!-- wx:if adds and removes nodes -->
+    <view class="muted center-text">
+      <text wx:if="{{count === 0}}">Zero</text>
+      <text wx:elif="{{count > 0}}">Positive</text>
+      <text wx:else>Negative</text>
+    </view>
+    <!-- hidden keeps the node and only hides it: cheaper when toggled often -->
+    <view class="tip" hidden="{{!showTip}}">I am shown and hidden with the hidden attribute.</view>
+    <view class="btn-row center">
+      <button class="btn btn-ghost btn-small" hover-class="btn-hover" bindtap="toggleTip">{{showTip ? 'Hide' : 'Show'}} tip</button>
+    </view>
+  </view>
+
+  <!-- 3. Lists -->
+  <view class="card">
+    <view class="section-title">Lists (wx:for) and path updates</view>
+    <view wx:for="{{todos}}" wx:key="id" class="todo">
+      <view class="todo-text {{item.done ? 'done' : ''}}" data-index="{{index}}" bindtap="toggleTodo">
+        {{item.done ? '☑' : '☐'}} {{item.text}}
+      </view>
+      <text class="todo-remove" data-index="{{index}}" bindtap="removeTodo">✕</text>
+    </view>
+    <view class="todo-add">
+      <input class="todo-input" value="{{newTodo}}" placeholder="New item" bindinput="onNewTodoInput" bindconfirm="addTodo" />
+      <button class="btn btn-primary btn-small" hover-class="btn-hover" bindtap="addTodo">Add</button>
+    </view>
+  </view>
+
+  <!-- 4. Events: a tap bubbles up to parents unless it is caught -->
+  <view class="card">
+    <view class="section-title">Events: bindtap bubbles, catchtap stops</view>
+    <view class="outer" bindtap="onOuterTap">
+      <view class="muted">Outer box taps: {{outerTaps}} · Button taps: {{innerTaps}}</view>
+      <view class="btn-row">
+        <button class="btn btn-ghost btn-small" bindtap="onInnerTap">bindtap (bubbles)</button>
+        <button class="btn btn-ghost btn-small" catchtap="onInnerTap">catchtap (stops)</button>
+      </view>
+    </view>
+  </view>
+</view>

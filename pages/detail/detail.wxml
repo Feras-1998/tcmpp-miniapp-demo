@@ -1,0 +1,48 @@
+<view wx:if="{{loading}}" class="hint">Loading…</view>
+
+<view wx:elif="{{product}}" class="detail">
+  <!-- swiper: built-in carousel. Tap an image to open the full-screen preview. -->
+  <swiper class="gallery" indicator-dots="{{product.images.length > 1}}" circular="{{true}}">
+    <swiper-item wx:for="{{product.images}}" wx:key="*this">
+      <image class="gallery-image" src="{{item}}" mode="aspectFit" data-url="{{item}}" bindtap="onPreview" />
+    </swiper-item>
+  </swiper>
+
+  <view class="page">
+    <view class="card">
+      <view class="price-row">
+        <text class="price">{{priceText}}</text>
+        <text wx:if="{{originalPriceText}}" class="old-price">{{originalPriceText}}</text>
+        <text wx:if="{{originalPriceText}}" class="discount">-{{product.discountPercentage}}%</text>
+      </view>
+      <view class="title">{{product.title}}</view>
+      <view class="muted">★ {{product.rating}} · {{product.stock}} in stock<text wx:if="{{product.brand}}"> · {{product.brand}}</text></view>
+      <view class="description">{{product.description}}</view>
+    </view>
+
+    <view wx:if="{{reviews.length > 0}}" class="card">
+      <view class="section-title">Reviews ({{reviews.length}})</view>
+      <view wx:for="{{reviews}}" wx:key="key" class="review">
+        <view class="review-head">
+          <text class="review-name">{{item.reviewerName}}</text>
+          <text class="review-stars">{{item.stars}}</text>
+        </view>
+        <view class="review-comment">{{item.comment}}</view>
+      </view>
+    </view>
+  </view>
+
+  <!-- Fixed bottom bar -->
+  <view class="bottom-bar">
+    <view class="bar-left">
+      <quantity-stepper value="{{quantity}}" min="{{1}}" max="{{product.stock || 99}}" bind:change="onQuantityChange" />
+      <text wx:if="{{inCart > 0}}" class="in-cart">{{inCart}} in cart</text>
+    </view>
+    <view class="bar-right">
+      <button class="btn btn-ghost btn-small" hover-class="btn-hover" bindtap="addToCart">Add to cart</button>
+      <button class="btn btn-primary btn-small" hover-class="btn-hover" bindtap="buyNow">Buy now</button>
+    </view>
+  </view>
+</view>
+
+<view wx:else class="hint">Product not found.</view>

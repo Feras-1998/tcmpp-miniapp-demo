@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "Product",
+  "usingComponents": {
+    "quantity-stepper": "/components/quantity-stepper/quantity-stepper"
+  }
+}

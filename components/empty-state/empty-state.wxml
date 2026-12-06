@@ -1,0 +1,9 @@
+<view class="empty">
+  <view class="icon">{{icon}}</view>
+  <view class="title">{{title}}</view>
+  <view wx:if="{{description}}" class="description">{{description}}</view>
+  <!-- Whatever the parent puts between the tags renders here -->
+  <view class="actions">
+    <slot></slot>
+  </view>
+</view>

@@ -1,0 +1,13 @@
+<view class="container">
+  <text class="title">Hello, {{user.username}}</text>
+  <text class="subtitle">Empty Tencent Cloud MiniApp is running.</text>
+  <button type="primary" bindtap="onTap">
+    <text wx:if="{{count === 0}}">
+      New Tap me
+    </text>
+    <text wx:if="{{count > 0}}">
+      Tap me
+    </text>
+  </button>
+  <text class="count">Tapped {{count}} times</text>
+</view>

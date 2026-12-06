@@ -1,0 +1,28 @@
+:host {
+  display: inline-block;
+}
+.stepper {
+  display: flex;
+  align-items: center;
+  height: 56rpx;
+  border: 1rpx solid #DCDFE5;
+  border-radius: 8rpx;
+}
+.step {
+  width: 60rpx;
+  line-height: 56rpx;
+  text-align: center;
+  font-size: 32rpx;
+  color: #1F2329;
+}
+.step.disabled {
+  color: #C9CDD4;
+}
+.value {
+  min-width: 64rpx;
+  line-height: 56rpx;
+  text-align: center;
+  font-size: 28rpx;
+  border-left: 1rpx solid #DCDFE5;
+  border-right: 1rpx solid #DCDFE5;
+}

@@ -1,0 +1,43 @@
+<view class="page">
+  <!-- Logged in: the user object comes from the shared store -->
+  <block wx:if="{{user}}">
+    <view class="card user">
+      <image class="avatar" src="{{user.image}}" mode="aspectFill" />
+      <view>
+        <view class="name">{{user.firstName}} {{user.lastName}}</view>
+        <view class="muted">@{{user.username}} · {{user.email}}</view>
+      </view>
+    </view>
+    <view class="actions">
+      <button class="btn btn-ghost" hover-class="btn-hover" loading="{{refreshing}}" bindtap="refreshProfile">Refresh profile</button>
+      <button class="btn btn-danger" hover-class="btn-hover" bindtap="logout">Log out</button>
+    </view>
+  </block>
+
+  <!-- Logged out -->
+  <view wx:else class="card">
+    <empty-state icon="👤" title="You are not logged in" description="Use the DummyJSON demo account to try login and checkout.">
+      <button class="btn btn-primary" hover-class="btn-hover" bindtap="goLogin">Log in</button>
+    </empty-state>
+  </view>
+
+  <view class="card">
+    <view class="section-title">Learn</view>
+    <view class="menu-row" hover-class="menu-row-hover" bindtap="openBasics">
+      <text>Rendering and lifecycle playground</text>
+      <text class="arrow">›</text>
+    </view>
+    <view class="menu-row" hover-class="menu-row-hover" bindtap="askHost">
+      <text>Call a super-app host API</text>
+      <text class="arrow">›</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">App info (from globalData)</view>
+    <view wx:for="{{appInfo}}" wx:key="label" class="info-row">
+      <text class="muted">{{item.label}}</text>
+      <text class="info-value">{{item.value}}</text>
+    </view>
+  </view>
+</view>

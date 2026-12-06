@@ -1,0 +1,31 @@
+:host {
+  display: block;
+}
+.load-more {
+  padding: 24rpx 0 32rpx;
+  text-align: center;
+  font-size: 24rpx;
+  color: #8A8F99;
+}
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.spinner {
+  width: 28rpx;
+  height: 28rpx;
+  margin-right: 12rpx;
+  border: 4rpx solid #DCDFE5;
+  border-top-color: #0052D9;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.error {
+  color: #D54941;
+}

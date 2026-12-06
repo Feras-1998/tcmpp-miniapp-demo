@@ -1,0 +1,49 @@
+.user {
+  display: flex;
+  align-items: center;
+}
+.avatar {
+  flex-shrink: 0;
+  width: 120rpx;
+  height: 120rpx;
+  margin-right: 24rpx;
+  border-radius: 50%;
+  background-color: #F2F3F5;
+}
+.name {
+  margin-bottom: 8rpx;
+  font-size: 34rpx;
+  font-weight: 600;
+}
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24rpx;
+}
+.actions .btn {
+  width: 48%;
+}
+.menu-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 24rpx 0;
+  border-top: 1rpx solid #F0F1F3;
+  font-size: 28rpx;
+}
+.menu-row-hover {
+  opacity: 0.6;
+}
+.arrow {
+  color: #B0B4BA;
+}
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12rpx 0;
+  font-size: 26rpx;
+}
+.info-value {
+  max-width: 60%;
+  text-align: right;
+  word-break: break-all;
+}

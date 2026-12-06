@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "Mini Shop",
+  "enablePullDownRefresh": true,
+  "backgroundTextStyle": "dark",
+  "usingComponents": {
+    "product-card": "/components/product-card/product-card",
+    "load-more": "/components/load-more/load-more",
+    "empty-state": "/components/empty-state/empty-state"
+  }
+}

@@ -1,0 +1,9 @@
+<view class="load-more">
+  <view wx:if="{{status === 'loading'}}" class="row">
+    <view class="spinner"></view>
+    <text>Loading…</text>
+  </view>
+  <text wx:elif="{{status === 'noMore'}}">You have reached the end</text>
+  <text wx:elif="{{status === 'error'}}" class="error" bindtap="onRetry">Could not load. Tap to retry</text>
+  <text wx:else>Scroll down to load more</text>
+</view>

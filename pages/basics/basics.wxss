@@ -1,0 +1,93 @@
+.btn-row {
+  margin-top: 20rpx;
+}
+.btn-row .btn {
+  margin: 0 16rpx 16rpx 0;
+}
+.center {
+  justify-content: center;
+}
+.center .btn {
+  margin: 0 8rpx 16rpx;
+}
+.center-text {
+  text-align: center;
+}
+.strong {
+  color: #0052D9;
+  font-weight: 600;
+}
+.log {
+  max-height: 420rpx;
+  overflow-y: auto;
+  padding: 16rpx;
+  border-radius: 12rpx;
+  background-color: #1F2329;
+  color: #E5E6EB;
+  font-family: Menlo, Consolas, monospace;
+  font-size: 22rpx;
+}
+.log-line {
+  padding: 4rpx 0;
+}
+.log-time {
+  margin-right: 12rpx;
+  color: #86909C;
+}
+.log-source {
+  margin-right: 12rpx;
+  color: #7BAAF7;
+}
+.counter {
+  margin: 8rpx 0 20rpx;
+  text-align: center;
+  font-size: 80rpx;
+  font-weight: 700;
+  color: #0052D9;
+}
+.tip {
+  margin: 16rpx 0;
+  padding: 20rpx;
+  border-radius: 12rpx;
+  background-color: #FFF7E8;
+  color: #AD6800;
+  font-size: 26rpx;
+}
+.todo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #F0F1F3;
+}
+.todo-text {
+  flex: 1;
+  font-size: 28rpx;
+}
+.todo-text.done {
+  color: #B0B4BA;
+  text-decoration: line-through;
+}
+.todo-remove {
+  padding: 0 8rpx 0 24rpx;
+  color: #B0B4BA;
+}
+.todo-add {
+  display: flex;
+  align-items: center;
+  margin-top: 20rpx;
+}
+.todo-input {
+  flex: 1;
+  height: 64rpx;
+  margin-right: 16rpx;
+  padding: 0 20rpx;
+  border-radius: 12rpx;
+  background-color: #F5F7FA;
+  font-size: 26rpx;
+}
+.outer {
+  padding: 20rpx;
+  border: 2rpx dashed #C9CDD4;
+  border-radius: 12rpx;
+}

@@ -1,0 +1,6 @@
+<view class="stepper">
+  <!-- catchtap so taps here do not reach a tappable parent row -->
+  <view class="step {{min >= value ? 'disabled' : ''}}" catchtap="onMinus">−</view>
+  <view class="value">{{value}}</view>
+  <view class="step {{value >= max ? 'disabled' : ''}}" catchtap="onPlus">+</view>
+</view>

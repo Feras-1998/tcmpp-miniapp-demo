@@ -1,0 +1,19 @@
+.list {
+  border-radius: 16rpx;
+  background-color: #FFFFFF;
+  overflow: hidden;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 28rpx 32rpx;
+  border-bottom: 1rpx solid #F0F1F3;
+  font-size: 28rpx;
+}
+.row.active {
+  color: #0052D9;
+  font-weight: 600;
+}
+.check {
+  color: #0052D9;
+}

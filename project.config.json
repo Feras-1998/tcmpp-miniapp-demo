@@ -1,0 +1,60 @@
+{
+	"description": "TypeScript demo miniapp for Tencent Cloud Super App as a Service (TCSAS, formerly TCMPP)",
+	"projectname": "tcmpp-miniapp-test-2",
+	"appid": "",
+	"compileType": "miniprogram",
+	"setting": {
+		"es6": true,
+		"enhance": true,
+		"postcss": true,
+		"minified": true,
+		"urlCheck": false,
+		"newFeature": true,
+		"nodeModules": true,
+		"autoAudits": false,
+		"uploadWithSourceMap": true,
+		"uglifyFileName": true,
+		"remoteDebugLogEnable": true,
+		"prefetch": false
+	},
+	"packOptions": {
+		"ignore": [
+			{
+				"type": "folder",
+				"value": "node_modules"
+			},
+			{
+				"type": "folder",
+				"value": "typings"
+			},
+			{
+				"type": "folder",
+				"value": "_backup"
+			},
+			{
+				"type": "suffix",
+				"value": ".ts"
+			},
+			{
+				"type": "file",
+				"value": "package.json"
+			},
+			{
+				"type": "file",
+				"value": "package-lock.json"
+			},
+			{
+				"type": "file",
+				"value": "tsconfig.json"
+			},
+			{
+				"type": "file",
+				"value": "README.md"
+			}
+		],
+		"include": []
+	},
+	"SASappid": "touristId",
+	"scripts": {},
+	"condition": {}
+}

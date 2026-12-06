@@ -1,0 +1,71 @@
+/* Component styles are isolated: app.wxss classes do not apply here. */
+:host {
+  display: block;
+  margin-bottom: 20rpx;
+}
+.card {
+  display: flex;
+  background-color: #FFFFFF;
+  border-radius: 16rpx;
+  padding: 20rpx;
+}
+.card-hover {
+  background-color: #F2F3F5;
+}
+.thumb {
+  flex-shrink: 0;
+  width: 180rpx;
+  height: 180rpx;
+  border-radius: 12rpx;
+  background-color: #F2F3F5;
+}
+.info {
+  flex: 1;
+  min-width: 0;
+  margin-left: 20rpx;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #1F2329;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.meta {
+  font-size: 24rpx;
+  color: #8A8F99;
+}
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.price {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #D54941;
+}
+.old-price {
+  margin-left: 12rpx;
+  font-size: 24rpx;
+  color: #B0B4BA;
+  text-decoration: line-through;
+}
+.add {
+  width: 56rpx;
+  height: 56rpx;
+  line-height: 52rpx;
+  text-align: center;
+  border-radius: 50%;
+  background-color: #0052D9;
+  color: #FFFFFF;
+  font-size: 40rpx;
+}
+.add-hover {
+  opacity: 0.7;
+}
